@@ -60,6 +60,7 @@ Many daily rare-answer trivia fans finish the official 7-prompt puzzle in three 
 - **[Catfishing](https://catfishing.net/)** — Guess 10 Wikipedia articles daily from their category tags.
 - **[Daily Dozen Trivia](https://dailydozentrivia.com/)** — 9 daily trivia categories with one Double Dip retry.
 - **[Chronophoto](https://www.chronophoto.app/)** — Guess the exact year historical photos were taken.
+- **[Quorbit](https://iquorbit.com/)** — Eight daily India & world trivia questions including Syzygy, plus a separate Rings connections puzzle. Free, browser-only, no sign-up. Syzygy, the eighth Daily question, is an open prompt where rarer valid answers score more.
 
 ---
 
