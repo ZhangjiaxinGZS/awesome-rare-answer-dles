@@ -26,6 +26,7 @@ Inspired by TV quiz formats like *Pointless* and popularized online by **Krillio
 | **Unicorner** | [unicornergame.lol](https://unicornergame.lol/) | Football (soccer) rare-answer trivia across players, clubs, managers, and stadiums. | Yes (1v1 + planned Infinity) | Yes |
 | **Rarest Answer Game** | [rarestanswergame.com](https://rarestanswergame.com/) | 7 open prompts per day scored from Common to Rarest based on player frequency. | Yes (Free Unlimited) | Yes |
 | **Wormillion** | [wormillion.com](https://wormillion.com/) | Geography rare-answer game where obscure cities, mountains, and rivers dig deeper underground. | Yes (`?mode=endless`) | Yes |
+| **Blitzillion** | [blitzillion.io](https://blitzillion.io/) | NFL rare-answer trivia: 7 daily 25s football prompts across players, QBs, teams, and Super Bowls; rarer valid picks score 10–100 yards (700 max). | Yes (Free `/unlimited` + `/archive`) | Yes |
 
 ---
 
