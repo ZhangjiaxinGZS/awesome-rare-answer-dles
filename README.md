@@ -26,6 +26,7 @@ Inspired by TV quiz formats like *Pointless* and popularized online by **Krillio
 | **Unicorner** | [unicornergame.lol](https://unicornergame.lol/) | Football (soccer) rare-answer trivia across players, clubs, managers, and stadiums. | Yes (1v1 + planned Infinity) | Yes |
 | **Rarest Answer Game** | [rarestanswergame.com](https://rarestanswergame.com/) | 7 open prompts per day scored from Common to Rarest based on player frequency. | Yes (Free Unlimited) | Yes |
 | **Wormillion** | [wormillion.com](https://wormillion.com/) | Geography rare-answer game where obscure cities, mountains, and rivers dig deeper underground. | Yes (`?mode=endless`) | Yes |
+| **Otakillion** | [otakillion.io](https://otakillion.io/) | Anime & manga rare-answer trivia: 7 daily prompts across series, characters, manga, studios and films, 25s each; rarer valid answers score 10–100 pts (700 max). | Yes (Free Unlimited + Archive) | Yes |
 
 ---
 
